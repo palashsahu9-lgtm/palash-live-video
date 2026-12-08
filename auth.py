@@ -75,7 +75,7 @@ def main():
 
     # 2. Build the dynamic title (YouTube max limit is 100 characters)
     new_title = (
-        f"Watch It Grow with every view {views:,} Views, {likes:,} Likes & Latest Comment by {latest_commenter}"
+        f"It Updates: {views:,} Views, {likes:,} Likes & Latest Comment by {latest_commenter}"
     )[:100]
 
     # 3. Preserve existing description and append live stats
